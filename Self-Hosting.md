@@ -1,6 +1,6 @@
 # Self Hosting
 
-VulnRadar is GPL-3.0 and runs on your own infrastructure with no plan limits — the entire detection engine is in this repo.
+VulnRadar is GPL-3.0 and runs on your own infrastructure with no plan limits; the entire detection engine is in this repo.
 
 - **Guide:** https://vulnradar.dev/docs/self-hosting
 - **Configuration reference:** https://vulnradar.dev/docs/config
