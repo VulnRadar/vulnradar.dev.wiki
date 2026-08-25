@@ -14,5 +14,12 @@ VulnRadar is an open-source web vulnerability scanner. Paste a URL and get a str
 - **[[Self Hosting]]**: run it yourself
 - **[[FAQ]]** · **[[Support]]**
 
+## Feature guides
+Full guides live in the app docs:
+- [Teams](https://vulnradar.dev/docs/teams) · [Scheduled Scans](https://vulnradar.dev/docs/scheduled-scans) · [Triage & Remediation](https://vulnradar.dev/docs/triage)
+- [Sharing & Public Pages](https://vulnradar.dev/docs/sharing) · [Account Security](https://vulnradar.dev/docs/account-security)
+- [GitHub Scanning](https://vulnradar.dev/docs/github) · [AI Features](https://vulnradar.dev/docs/ai) · [Reports & Compliance](https://vulnradar.dev/docs/reports)
+- [API Playground](https://vulnradar.dev/docs/api/playground) · [CLI](https://vulnradar.dev/docs/cli)
+
 ## Try it now
 Scan a URL at **https://vulnradar.dev** · Live demo: https://vulnradar.dev/demo
